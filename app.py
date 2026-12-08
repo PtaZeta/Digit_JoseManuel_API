@@ -15,7 +15,7 @@ def cors(resp):
 
 @app.route("/")
 def inicio():
-    return jsonify({"mensaje": "API Python del Gimnasio Tierra", "version": 1})
+    return jsonify({"mensaje": "API Python del Gimnasio Tierra", "version": 2})
 
 @app.route("/api/clases")
 def clases():
